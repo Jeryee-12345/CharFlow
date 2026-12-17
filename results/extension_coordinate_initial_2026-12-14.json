@@ -1,0 +1,51 @@
+{
+  "time_utc": "2026-12-14T08:45:03.185558+00:00",
+  "case": "coordinate",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "dry_run": false,
+  "expected": [
+    "COORD-A: row 4 column 10",
+    "COORD-B: row 6 column 30",
+    "BOUND!?: row 5 column 10; out-of-range commands retain cursor"
+  ],
+  "chunks": [
+    {
+      "hex": "1b5b333b31485b315d20434f4f5244494e415445",
+      "bytes": 20,
+      "sent": true
+    },
+    {
+      "hex": "1b5b343b313048434f4f52442d41",
+      "bytes": 14,
+      "sent": true
+    },
+    {
+      "hex": "1b5b363b333048434f4f52442d42",
+      "bytes": 14,
+      "sent": true
+    },
+    {
+      "hex": "1b5b353b313048424f554e44",
+      "bytes": 12,
+      "sent": true
+    },
+    {
+      "hex": "1b5b33313b314821",
+      "bytes": 8,
+      "sent": true
+    },
+    {
+      "hex": "1b5b313b3831483f",
+      "bytes": 8,
+      "sent": true
+    }
+  ],
+  "screen_observation": {
+    "status": "NOT_OBSERVABLE",
+    "source": "user现场观察",
+    "verbatim": "没有，显示器灯都是黄的，没有反应",
+    "note": "Monitor had no visible picture; coordinate result cannot be judged."
+  },
+  "transmission_status": "SENT"
+}

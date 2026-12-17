@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-15T09:02:30.633719+00:00",
+  "case": "pos_commit",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "0d0a",
+  "expected": "Cursor moves to row 5 column 10, right of TARGET:, with no extra newline",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "user_reply": "是的",
+    "confirmed": "一次Enter后光标移到第5行第10列，未额外换行"
+  },
+  "bytes_sent": 2,
+  "transmission_status": "SENT"
+}

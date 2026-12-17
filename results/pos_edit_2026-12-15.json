@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-15T08:57:49.698908+00:00",
+  "case": "pos_edit",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "2831302c3429087f3529",
+  "expected": "Row 4 prompt is followed by (10,5); cursor remains after closing parenthesis before Enter",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "user_reply": "是的",
+    "confirmed": "提示后显示(10,5)，光标仍在右括号后，未提前跳转"
+  },
+  "bytes_sent": 10,
+  "transmission_status": "SENT"
+}

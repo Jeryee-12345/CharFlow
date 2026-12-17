@@ -1,0 +1,39 @@
+{
+  "time_utc": "2026-12-14T08:59:24.383371+00:00",
+  "case": "backspace",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "dry_run": false,
+  "expected": [
+    "ABX: row 21; fourth cell blank (0x08)",
+    "ABX: row 22; fourth cell blank (0x7f)"
+  ],
+  "chunks": [
+    {
+      "hex": "1b5b32303b31485b355d204241434b5350414345202f2044454c",
+      "bytes": 26,
+      "sent": true
+    },
+    {
+      "hex": "1b5b32313b314841424344080858",
+      "bytes": 14,
+      "sent": true
+    },
+    {
+      "hex": "1b5b32323b3148414243447f7f58",
+      "bytes": 14,
+      "sent": true
+    }
+  ],
+  "screen_observation": {
+    "status": "INTERRUPTED_NOT_CONFIRMED",
+    "source": "user现场反馈",
+    "verbatim": "实验室断电了，今天先到这里",
+    "note": "No visual pass/fail conclusion; no further hardware actions performed."
+  },
+  "control_lines": {
+    "dtr": false,
+    "rts": false
+  },
+  "transmission_status": "SENT"
+}

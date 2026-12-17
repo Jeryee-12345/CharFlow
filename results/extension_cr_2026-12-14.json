@@ -1,0 +1,32 @@
+{
+  "time_utc": "2026-12-14T08:56:42.995565+00:00",
+  "case": "cr",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "dry_run": false,
+  "expected": [
+    "XYCDE: row 13 column 1; CR returns to same-row start"
+  ],
+  "chunks": [
+    {
+      "hex": "1b5b31323b31485b335d2043415252494147452052455455524e",
+      "bytes": 26,
+      "sent": true
+    },
+    {
+      "hex": "1b5b31333b314841424344450d5859",
+      "bytes": 15,
+      "sent": true
+    }
+  ],
+  "screen_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "显示XYCDE，符合"
+  },
+  "control_lines": {
+    "dtr": false,
+    "rts": false
+  },
+  "transmission_status": "SENT"
+}

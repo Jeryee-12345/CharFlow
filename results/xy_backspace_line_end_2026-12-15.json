@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-15T08:34:32.252205+00:00",
+  "case": "backspace_line_end",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "28312c37294c494e452d454e440d0a08",
+  "expected": "LINE-END remains on row 7; cursor returns after D at column 9, not column 80",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "LINE-END完整，光标紧跟D后，符合"
+  },
+  "bytes_sent": 16,
+  "transmission_status": "SENT"
+}

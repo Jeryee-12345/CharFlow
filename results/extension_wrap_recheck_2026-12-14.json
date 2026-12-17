@@ -1,0 +1,65 @@
+{
+  "time_utc": "2026-12-14T08:53:42.661068+00:00",
+  "case": "wrap",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "dry_run": false,
+  "expected": [
+    "ROW07/ROW08/ROW09/ROW10/ROW11 label five consecutive rows",
+    "ABC: same row as ROW09, columns 78..80",
+    "DE: same row as ROW10, columns 1..2; no blank row between ABC and DE"
+  ],
+  "chunks": [
+    {
+      "hex": "1b5b373b3148524f573037202d2d2d2d2d2d5245464552454e43452d2d2d2d2d2d",
+      "bytes": 33,
+      "sent": true
+    },
+    {
+      "hex": "1b5b383b3148524f573038205b325d204155544f2057524150",
+      "bytes": 25,
+      "sent": true
+    },
+    {
+      "hex": "1b5b393b31482020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+      "bytes": 86,
+      "sent": true
+    },
+    {
+      "hex": "1b5b31303b31482020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+      "bytes": 87,
+      "sent": true
+    },
+    {
+      "hex": "1b5b31313b3148524f573131202d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d",
+      "bytes": 33,
+      "sent": true
+    },
+    {
+      "hex": "1b5b393b3148524f573039",
+      "bytes": 11,
+      "sent": true
+    },
+    {
+      "hex": "1b5b31303b313048524f573130",
+      "bytes": 13,
+      "sent": true
+    },
+    {
+      "hex": "1b5b393b3738484142434445",
+      "bytes": 12,
+      "sent": true
+    }
+  ],
+  "screen_observation": {
+    "status": "INCONCLUSIVE",
+    "source": "user现场观察",
+    "verbatim": "ABC看不清在不在同行，中间做个标记",
+    "next_step": "Add horizontal guides and CENTER09/CENTER10 markers"
+  },
+  "control_lines": {
+    "dtr": false,
+    "rts": false
+  },
+  "transmission_status": "SENT"
+}

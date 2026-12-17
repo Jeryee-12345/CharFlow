@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "requested": [
+    "coordinate",
+    "automatic wrap",
+    "carriage return",
+    "line feed/CRLF",
+    "backspace/DEL",
+    "scroll"
+  ],
+  "excluded": [
+    "higher resolution with external DDR3"
+  ],
+  "normal_image": "build/fpga/charflow_nano.fs",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "software_vectors_status": "PASS: all six exact UART payload vectors checked against C terminal",
+  "full_simulation_status": "PASS",
+  "full_simulation_log": "results/simulation_extensions_2026-12-14.txt",
+  "hardware_status": "STOPPED_AT_USER_REQUEST_POWER_OUTAGE",
+  "coordinate_attempt": "Serial transmission completed; user reported no visible image and yellow monitor indicator; not a coordinate pass/fail conclusion",
+  "recovery": "SRAM reload returned 0; user reported 先有彩条，后有文字",
+  "cases": {
+    "coordinate": "PASS: user confirmed placement and invalid-coordinate retention",
+    "wrap": "PASS: row/center guides confirmed ABC and DE occupy adjacent rows",
+    "cr": "PASS: XYCDE on same row",
+    "lf": "PASS: LF preserves column; CRLF returns to row start",
+    "backspace": "INTERRUPTED: sent successfully, no user visual confirmation before power outage",
+    "scroll": "NOT_SENT: user stopped tests before scroll"
+  },
+  "stop_reason": "实验室断电了，今天先到这里",
+  "next_steps": [
+    "Restore board power and HDMI",
+    "Reload build/fpga/charflow_nano.fs into SRAM; leave Flash unchanged",
+    "Wait for member placeholder text",
+    "Repeat backspace/DEL and confirm screen",
+    "Run scroll and confirm screen"
+  ],
+  "flash_written": false,
+  "normal_bitstream_modified": false,
+  "guide_vector_recheck": "PASS: all six vectors after adding row and center guides"
+}

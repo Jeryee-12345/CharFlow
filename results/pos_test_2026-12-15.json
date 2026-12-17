@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-15",
+  "feature": "Pos interactive coordinates",
+  "simulation": "PASS",
+  "timing": "PASS",
+  "sram_download": "PASS",
+  "flash_written": false,
+  "observations": {
+    "prompt": {
+      "status": "PASS",
+      "transmission_log": "results/pos_prompt_2026-12-15.json",
+      "user_reply": "是，不过还有一行TARGET"
+    },
+    "edit": {
+      "status": "PASS",
+      "transmission_log": "results/pos_edit_2026-12-15.json",
+      "user_reply": "是的",
+      "confirmed": "提示后显示(10,5)，光标仍在右括号后，未提前跳转"
+    },
+    "commit": {
+      "status": "PASS",
+      "transmission_log": "results/pos_commit_2026-12-15.json",
+      "user_reply": "是的",
+      "confirmed": "一次Enter后光标移到第5行第10列，未额外换行"
+    }
+  },
+  "tested_interactive_flow": "PASS",
+  "limitations": [
+    "错误坐标重试与缓冲边界仅自动测试，本轮未人工实板观察",
+    "未写Flash"
+  ]
+}

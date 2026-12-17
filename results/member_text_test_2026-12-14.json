@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "test": "five-second startup and member placeholder text",
+  "board_detected": {
+    "idcode": "0x81b",
+    "model": "GW2A(R)-18(C)"
+  },
+  "download": {
+    "command": "openFPGALoader -b tangnano20k -m build/fpga/charflow_nano.fs",
+    "exit_code": 0,
+    "destination": "SRAM",
+    "flash_written": false,
+    "log": "results/member_text_sram_2026-12-14.txt"
+  },
+  "bitstream_sha256": "30808ef5f09d632a1e7a536c5f5161cb0d08c883fc652f496b7851a1e679625f",
+  "matches_2026_12_10_tested_artifact": true,
+  "expected_lines": [
+    "MEMBER 1: SET NAME AND ID",
+    "MEMBER 2: SET NAME AND ID"
+  ],
+  "display_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "两行文字都正常显示"
+  },
+  "actual_member_identity_configured": false,
+  "measured_startup_duration_seconds": null,
+  "current_running_image": "normal terminal in SRAM",
+  "not_verified": [
+    "actual member names and IDs",
+    "measured five-second interval",
+    "UART input",
+    "Flash cold boot"
+  ]
+}

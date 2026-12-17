@@ -1,0 +1,17 @@
+// CANDIDATE ONLY: Nano 20K GW2AR-LV18QN88C8/I7, official Sipeed HDMI/UART examples.
+// https://github.com/sipeed/TangNano-20K-example at e23949a0a77381b94960cbc4e97a7c5e5ba8d222
+// Verify actual board revision before programming. Not a Primer 20K constraint file.
+IO_LOC "I_clk" 4;
+IO_PORT "I_clk" IO_TYPE=LVCMOS33 BANK_VCCIO=3.3;
+IO_LOC "I_rst" 88;
+IO_PORT "I_rst" IO_TYPE=LVCMOS33 PULL_MODE=DOWN BANK_VCCIO=3.3;
+IO_LOC "uart_rx" 70;
+IO_PORT "uart_rx" IO_TYPE=LVCMOS33 BANK_VCCIO=3.3;
+IO_LOC "O_tmds_clk_p" 33,34;
+IO_LOC "O_tmds_data_p[0]" 35,36;
+IO_LOC "O_tmds_data_p[1]" 37,38;
+IO_LOC "O_tmds_data_p[2]" 39,40;
+IO_PORT "O_tmds_clk_p" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+IO_PORT "O_tmds_data_p[0]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+IO_PORT "O_tmds_data_p[1]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;
+IO_PORT "O_tmds_data_p[2]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5 BANK_VCCIO=3.3;

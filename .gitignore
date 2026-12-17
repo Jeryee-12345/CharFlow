@@ -1,0 +1,11 @@
+firmware/build/
+project/impl/
+project/*.log
+project/*.rpt
+__pycache__/
+*.vcd
+impl/
+*.log
+*.rpt
+*.rpt.txt
+build/

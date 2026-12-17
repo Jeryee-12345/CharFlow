@@ -1,0 +1,5 @@
+make: Entering directory '/home/jrt/智能芯片/CharFlow/firmware'
+make: Nothing to be done for 'all'.
+make: Leaving directory '/home/jrt/智能芯片/CharFlow/firmware'
+Gowin exit code: 0; artifacts: /home/jrt/智能芯片/CharFlow/build/fpga
+STA violations: setup/recovery=0, hold/removal=0

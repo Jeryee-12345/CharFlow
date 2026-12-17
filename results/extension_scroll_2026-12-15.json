@@ -1,0 +1,53 @@
+{
+  "time_utc": "2026-12-15T06:47:29.101370+00:00",
+  "case": "scroll",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "dry_run": false,
+  "expected": [
+    "SCROLL-A/B/C/D: rows 27/28/29/30, column 1",
+    "Old row 1 disappears; old row 2 becomes row 1"
+  ],
+  "chunks": [
+    {
+      "hex": "1b5b32363b31485b365d205343524f4c4c",
+      "bytes": 17,
+      "sent": true
+    },
+    {
+      "hex": "1b5b32383b31485343524f4c4c2d41",
+      "bytes": 15,
+      "sent": true
+    },
+    {
+      "hex": "1b5b32393b31485343524f4c4c2d42",
+      "bytes": 15,
+      "sent": true
+    },
+    {
+      "hex": "1b5b33303b31485343524f4c4c2d43",
+      "bytes": 15,
+      "sent": true
+    },
+    {
+      "hex": "0d0a",
+      "bytes": 2,
+      "sent": true
+    },
+    {
+      "hex": "5343524f4c4c2d44",
+      "bytes": 8,
+      "sent": true
+    }
+  ],
+  "screen_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "底部四行和顶部上移都符合"
+  },
+  "control_lines": {
+    "dtr": false,
+    "rts": false
+  },
+  "transmission_status": "SENT"
+}

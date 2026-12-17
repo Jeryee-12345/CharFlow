@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-15T07:49:21.554004+00:00",
+  "case": "coordinate",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "1b5b353b31485441524745543a1b5b353b313048",
+  "expected": "Cursor moves without a following printable character to row 5 column 10, right of TARGET:",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "已移到TARGET右侧并闪烁，符合"
+  },
+  "bytes_sent": 20,
+  "transmission_status": "SENT"
+}

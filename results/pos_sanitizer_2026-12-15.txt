@@ -1,0 +1,5 @@
+PASS: cross-line Backspace/DEL use actual row end, blank/trailing-space/full-row boundaries
+PASS: Pos prompt, visible BS/DEL editing, deferred Enter commit and CRLF consumed once
+PASS: command editing/case, LF/CR/CRLF, spaces, limits and invalid/incomplete/empty retry
+PASS: coordinate buffer bound and prompt protected from backspace
+PASS: sparse/scroll-aware Backspace, literal tuples outside Pos, exact command and ANSI compatibility

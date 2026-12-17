@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-15T08:56:39.793649+00:00",
+  "case": "pos_prompt",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "1b5b353b31485441524745543a1b5b333b3148506f730d0a",
+  "expected": "Row 3 shows Pos; row 4 shows Please enter coordinates (x,y): and an editing cursor",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "user_reply": "是，不过还有一行TARGET",
+    "note": "TARGET: is the row-5 visual reference sent by test fixture"
+  },
+  "bytes_sent": 24,
+  "transmission_status": "SENT"
+}

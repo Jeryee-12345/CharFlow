@@ -1,0 +1,7 @@
+Source: https://github.com/dhepper/font8x8
+Revision: 8e279d2d864e79128e96188a6b9526cfa3fbfef9
+File: font8x8_basic.h (retained unchanged)
+Author: Daniel Hepper; derived from public-domain IBM VGA fonts and Marcel Sondaar.
+License: Public Domain (see original file header).
+Changes: scripts/make_font.py duplicates each row to 8x16 and reverses bit order
+so bit 7 is the leftmost pixel. font8x16.hex contains 128 * 16 byte rows.

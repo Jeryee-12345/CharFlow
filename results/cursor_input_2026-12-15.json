@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-12-15T07:48:29.394856+00:00",
+  "case": "input",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "1b5b333b31484142430844",
+  "expected": "Row 3 shows ABD; blinking underline follows D at column 4",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "显示ABD，光标在D后闪烁，符合"
+  },
+  "bytes_sent": 11,
+  "transmission_status": "SENT"
+}

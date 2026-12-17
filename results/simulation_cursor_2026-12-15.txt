@@ -1,0 +1,40 @@
+make: Entering directory '/home/jrt/智能芯片/CharFlow/firmware'
+make: Nothing to be done for 'all'.
+make: Leaving directory '/home/jrt/智能芯片/CharFlow/firmware'
+PASS: frame timing, bars, startup and reset
+PASS: APB text register access and bounds
+PASS: UART receive, framing and FIFO
+PASS: false starts, back-to-back UART frames and baud tolerance
+PASS: APB UART registers
+PASS: TMDS control symbols and data roundtrip
+PASS: dual-clock character RAM, font, full-frame renderer and mode alignment
+PASS: atomic cursor CDC, busy stability, coalescing and reset recovery
+PASS: underline geometry, cell boundaries, blanking, enable, blink and movement restart
+PASS: full-frame cursor overlay aligns with text RAM/ROM and blanking
+PASS: Wishbone/APB setup, waits, errors and single completion
+PASS: APB peripheral decode and unmapped response
+PASS: instruction/data RAM, byte writes and address errors
+PASS: asynchronous assertion and synchronous reset release
+PASS: clock frequencies, PLL/reset startup and reset assertion
+PASS: DDR serializer bit order, continuous words and differential outputs
+PASS: DVI control mapping and RGB channel order
+PASS: standalone color-bar top, complete frame and encoded HDMI channels
+PASS: real VexRiscv boot, firmware greeting and UART to RAM and visible glyph (623848 cycles)
+PASS: terminal cursor, editing and scroll
+PASS: cursor publication after input, ANSI positioning, wrap, CR/LF, deletion and scroll
+PASS: serial coordinate command and out-of-range position
+PASS: automatic wrap at right edge
+PASS: carriage return moves to start of same row
+PASS: backspace erases and permits replacement
+PASS: full-screen scroll shifts all rows and clears last row
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+PASS: extension byte stream coordinate
+PASS: extension byte stream wrap
+PASS: extension byte stream cr
+PASS: extension byte stream lf
+PASS: extension byte stream backspace
+PASS: extension byte stream scroll

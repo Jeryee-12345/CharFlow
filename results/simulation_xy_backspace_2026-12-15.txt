@@ -1,0 +1,51 @@
+make: Entering directory '/home/jrt/智能芯片/CharFlow/firmware'
+/opt/xpack-riscv-none-elf-gcc-13.3.0-2/bin/riscv-none-elf-gcc -march=rv32i -mabi=ilp32 -Os -g -ffreestanding -fno-builtin -fno-pic -msmall-data-limit=0 -Wall -Wextra -Werror -Iinclude  src/start.S src/main.c src/uart.c src/terminal.c -nostdlib -nostartfiles -Wl,-T,linker.ld,-Map,build/firmware.map,--gc-sections -Wl,--no-relax -o build/firmware.elf
+/opt/xpack-riscv-none-elf-gcc-13.3.0-2/bin/../lib/gcc/riscv-none-elf/13.3.0/../../../../riscv-none-elf/bin/ld: warning: build/firmware.elf has a LOAD segment with RWX permissions
+/opt/xpack-riscv-none-elf-gcc-13.3.0-2/bin/riscv-none-elf-size build/firmware.elf
+   text	   data	    bss	    dec	    hex	filename
+   2182	      0	   2466	   4648	   1228	build/firmware.elf
+/opt/xpack-riscv-none-elf-gcc-13.3.0-2/bin/riscv-none-elf-objcopy -O binary build/firmware.elf build/firmware.bin
+python3 ../scripts/bin_to_hex.py build/firmware.bin build/firmware.hex --width 32 --depth 8192
+/opt/xpack-riscv-none-elf-gcc-13.3.0-2/bin/riscv-none-elf-objdump -d build/firmware.elf > build/firmware.dis
+python3 ../scripts/gowin_ram.py build/firmware.bin build/gowin_boot_storage.v
+make: Leaving directory '/home/jrt/智能芯片/CharFlow/firmware'
+PASS: frame timing, bars, startup and reset
+PASS: APB text register access and bounds
+PASS: UART receive, framing and FIFO
+PASS: false starts, back-to-back UART frames and baud tolerance
+PASS: APB UART registers
+PASS: TMDS control symbols and data roundtrip
+PASS: dual-clock character RAM, font, full-frame renderer and mode alignment
+PASS: atomic cursor CDC, busy stability, coalescing and reset recovery
+PASS: underline geometry, cell boundaries, blanking, enable, blink and movement restart
+PASS: full-frame cursor overlay aligns with text RAM/ROM and blanking
+PASS: Wishbone/APB setup, waits, errors and single completion
+PASS: APB peripheral decode and unmapped response
+PASS: instruction/data RAM, byte writes and address errors
+PASS: asynchronous assertion and synchronous reset release
+PASS: clock frequencies, PLL/reset startup and reset assertion
+PASS: DDR serializer bit order, continuous words and differential outputs
+PASS: DVI control mapping and RGB channel order
+PASS: standalone color-bar top, complete frame and encoded HDMI channels
+PASS: real VexRiscv boot, firmware greeting and UART to RAM and visible glyph (623848 cycles)
+PASS: terminal cursor, editing and scroll
+PASS: cursor publication after input, ANSI positioning, wrap, CR/LF, deletion and scroll
+PASS: cross-line Backspace/DEL use actual row end, blank/trailing-space/full-row boundaries
+PASS: immediate (x,y), spaces, range rejection, sparse-row editing and scroll-aware row end
+PASS: literal parentheses, partial flush/editing, buffer bound and legacy ANSI compatibility
+PASS: serial coordinate command and out-of-range position
+PASS: automatic wrap at right edge
+PASS: carriage return moves to start of same row
+PASS: backspace erases and permits replacement
+PASS: full-screen scroll shifts all rows and clears last row
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+PASS: extension byte stream coordinate
+PASS: extension byte stream wrap
+PASS: extension byte stream cr
+PASS: extension byte stream lf
+PASS: extension byte stream backspace
+PASS: extension byte stream scroll

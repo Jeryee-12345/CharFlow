@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "resume_from": "results/extensions_test_2026-12-14.json",
+  "requested_today": [
+    "backspace/DEL",
+    "scroll"
+  ],
+  "excluded": [
+    "higher resolution with external DDR3"
+  ],
+  "hardware_status": "PASS_FOR_REQUESTED_EXTENSIONS_EXCLUDING_DDR3",
+  "bitstream_sha256": "30808ef5f09d632a1e7a536c5f5161cb0d08c883fc652f496b7851a1e679625f",
+  "sram_reload": {
+    "exit_code": 0,
+    "log": "results/extensions_resume_sram_2026-12-15.txt"
+  },
+  "flash_written": false,
+  "software_vector_recheck": "PASS: all six byte streams checked against C terminal after relocating Backspace labels",
+  "previously_confirmed": {
+    "coordinate": "PASS: user confirmed placement and invalid-coordinate retention",
+    "wrap": "PASS: row/center guides confirmed ABC and DE occupy adjacent rows",
+    "cr": "PASS: XYCDE on same row",
+    "lf": "PASS: LF preserves column; CRLF returns to row start"
+  },
+  "cases": {
+    "backspace": "PASS: both 0x08 and 0x7f produce ABX with no residual D",
+    "scroll": "PASS: SCROLL-A/B/C/D occupy final four rows and previous row 2 moves to row 1"
+  },
+  "full_simulation_status": "PASS",
+  "full_simulation_log": "results/simulation_extensions_2026-12-15.txt",
+  "aggregate_confirmed": {
+    "coordinate": "PASS: user confirmed placement and invalid-coordinate retention",
+    "wrap": "PASS: row/center guides confirmed ABC and DE occupy adjacent rows",
+    "cr": "PASS: XYCDE on same row",
+    "lf": "PASS: LF preserves column; CRLF returns to row start",
+    "backspace": "PASS: both 0x08 and 0x7f produce ABX with no residual D",
+    "scroll": "PASS: SCROLL-A/B/C/D occupy final four rows and previous row 2 moves to row 1"
+  },
+  "observation_sources": {
+    "backspace": "results/extension_backspace_visible_2026-12-15.json",
+    "scroll": "results/extension_scroll_2026-12-15.json",
+    "previous_cases": "results/extensions_test_2026-12-14.json"
+  },
+  "current_running_image": "normal terminal in SRAM, scroll test remains visible",
+  "not_verified": [
+    "higher resolution/DDR3 excluded by request",
+    "Flash cold boot",
+    "exact monitor refresh rate",
+    "continuous full-rate no-loss UART stress"
+  ]
+}

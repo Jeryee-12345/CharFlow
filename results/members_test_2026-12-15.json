@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "member_lines": [
+    "JIA RONGTIAN 2454311",
+    "WU XUHUI 2450967"
+  ],
+  "simulation": "PASS: full regression and real CPU checks both complete lines and padding",
+  "timing": "PASS: setup/recovery=0, hold/removal=0",
+  "sram_download": "PASS: exit 0, Done/DONE",
+  "flash_written": false,
+  "screen_observation": {
+    "status": "PASS",
+    "user_reply": "yes",
+    "confirmed": "彩条后前两行完整显示JIA RONGTIAN 2454311及WU XUHUI 2450967"
+  }
+}

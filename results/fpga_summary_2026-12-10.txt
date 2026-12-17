@@ -1,0 +1,46 @@
+2026-12-10: Candidate Tang Nano 20K build
+Tool: Gowin Education V1.9.9.03
+Part: GW2AR-LV18QN88C8/I7
+Synthesis / place-and-route / bitstream generation: PASS
+STA setup/recovery violated endpoints: 0
+STA hold/removal violated endpoints: 0
+STA paths analyzed: 3342
+Constrained clocks: 27.000 / 126.000 / 25.200 MHz
+Hardware programming / monitor / UART validation: NOT EXECUTED
+
+----------------------------------------------------------
+  Resources                   | Usage
+  ----------------------------------------------------------
+  Logic                       | 1806/20736  9%
+    --LUT,ALU,ROM16           | 1794(1596 LUT, 198 ALU, 0 ROM16)
+    --SSRAM(RAM16)            | 2
+  Register                    | 1009/15750  7%
+    --Logic Register as Latch | 0/15552  0%
+    --Logic Register as FF    | 1008/15552  7%
+    --I/O Register as Latch   | 0/198  0%
+    --I/O Register as FF      | 1/198  <1%
+  CLS                         | 1387/10368  14%
+  I/O Port                    | 11
+  I/O Buf                     | 7
+    --Input Buf               | 3
+    --Output Buf              | 4
+    --Inout Buf               | 0
+  IOLOGIC                     | 7%
+    --OSER10                  | 4
+  BSRAM                       | 46%
+    --SDPB                    | 4
+    --DPB                     | 16
+    --pROM                    | 1
+  DSP                         | 0%
+  PLL                         | 1/2  50%
+  DCS                         | 0/8  0%
+  DQCE                        | 0/24  0%
+  OSC                         | 0/1  0%
+  CLKDIV                      | 1/8  13%
+  DLLDLY                      | 0/8  0%
+  DQS                         | 0/1  0%
+  DHCEN                       | 0/16  0%
+  ==========================================================
+
+Report source: build/fpga/charflow_nano.rpt.txt and charflow_nano_tr_content.html
+Warnings and limits: see docs/verification.md and build/fpga/build.log

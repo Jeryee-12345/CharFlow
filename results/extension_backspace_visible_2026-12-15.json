@@ -1,0 +1,64 @@
+{
+  "time_utc": "2026-12-15T06:45:17.950023+00:00",
+  "case": "backspace",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "dry_run": false,
+  "expected": [
+    "ABX: row 5; fourth cell blank, BS08 label at column 10 (0x08)",
+    "ABX: row 6; fourth cell blank, DEL7F label at column 10 (0x7f)"
+  ],
+  "chunks": [
+    {
+      "hex": "1b5b32303b31482020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+      "bytes": 87,
+      "sent": true
+    },
+    {
+      "hex": "1b5b32313b31482020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+      "bytes": 87,
+      "sent": true
+    },
+    {
+      "hex": "1b5b32323b31482020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020202020",
+      "bytes": 87,
+      "sent": true
+    },
+    {
+      "hex": "1b5b343b31485b355d204241434b5350414345202f2044454c",
+      "bytes": 25,
+      "sent": true
+    },
+    {
+      "hex": "1b5b353b314841424344080858",
+      "bytes": 13,
+      "sent": true
+    },
+    {
+      "hex": "1b5b353b31304842533038",
+      "bytes": 11,
+      "sent": true
+    },
+    {
+      "hex": "1b5b363b3148414243447f7f58",
+      "bytes": 13,
+      "sent": true
+    },
+    {
+      "hex": "1b5b363b31304844454c3746",
+      "bytes": 12,
+      "sent": true
+    }
+  ],
+  "screen_observation": {
+    "status": "PASS",
+    "source": "user现场观察",
+    "verbatim": "其他都符合，[5] BACKSPACE / DEL在两行MEMBER文字下面隔一行",
+    "note": "One blank row before row-4 title is expected; both ABX results confirmed."
+  },
+  "control_lines": {
+    "dtr": false,
+    "rts": false
+  },
+  "transmission_status": "SENT"
+}

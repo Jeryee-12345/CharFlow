@@ -1,0 +1,20 @@
+{
+  "time_utc": "2026-12-15T09:26:29.977292+00:00",
+  "case": "pos_clear",
+  "port": "/dev/serial/by-id/usb-SIPEED_USB_Debugger_2025030317-if01-port0",
+  "baud": 115200,
+  "payload_hex": "1b5b363b31484b4545507c52454d4f56451b5b373b31484c4f5745522d52454d4f56451b5b33303b31485441494c2d52454d4f56451b5b333b3148506f730d0a28362c36290d0a",
+  "expected": "Row 6 shows only KEEP| with cursor immediately after |; rows 7..30 are blank; names and Pos prompt above remain",
+  "dry_run": false,
+  "screen_observation": {
+    "status": "PASS",
+    "user_reply": "是的",
+    "confirmed": "第6行仅KEEP|且光标紧随其后；REMOVE、LOWER-REMOVE、TAIL-REMOVE消失；上方姓名学号与Pos提示保留"
+  },
+  "bytes_sent": 71,
+  "transmission_status": "SENT",
+  "simulation": "PASS: full regression, real CPU 1211881 cycles",
+  "timing": "PASS: setup/recovery=0, hold/removal=0",
+  "sram_download": "PASS: exit 0, Done/DONE",
+  "flash_written": false
+}
